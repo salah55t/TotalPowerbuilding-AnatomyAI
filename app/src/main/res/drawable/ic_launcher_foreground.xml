@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dumbbell launcher glyph (blue bar + gold plates) on the studio background.
+     Drawn inside the adaptive-icon safe zone (scaled around the 108dp center). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.55"
+        android:scaleY="0.55"
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Bar -->
+        <path
+            android:fillColor="#66B3FF"
+            android:pathData="M40,51.5 L68,51.5 L68,56.5 L40,56.5 Z" />
+        <!-- Inner plates -->
+        <path
+            android:fillColor="#66B3FF"
+            android:pathData="M33,46 L41,46 L41,62 L33,62 Z" />
+        <path
+            android:fillColor="#66B3FF"
+            android:pathData="M67,46 L75,46 L75,62 L67,62 Z" />
+        <!-- Outer plates (gold) -->
+        <path
+            android:fillColor="#FFCF55"
+            android:pathData="M25,42 L33,42 L33,66 L25,66 Z" />
+        <path
+            android:fillColor="#FFCF55"
+            android:pathData="M75,42 L83,42 L83,66 L75,66 Z" />
+    </group>
+</vector>

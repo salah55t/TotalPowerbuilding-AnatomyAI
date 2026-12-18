@@ -1,0 +1,75 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
+
+    <!-- General -->
+    <string name="app_name">Total Power and Anatomy AI</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_program">Program</string>
+    <string name="nav_videos">Videos</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="error_loading_program">Could not load the program. Check the app files and try again.</string>
+    <string name="done">Done</string>
+    <string name="progress_summary">%1$d/%2$d done</string>
+    <string name="week_number">Week %1$d</string>
+    <string name="sets_reps_format">%1$d sets × %2$d</string>
+    <string name="load_format">Load: %1$s</string>
+    <string name="rest_format">Rest %1$d s</string>
+    <string name="cue_title">Form cue</string>
+
+    <!-- Home -->
+    <string name="home_weeks_days">%1$d weeks • %2$d training days per week</string>
+    <string name="home_select_week">Pick a week to see its block and plan</string>
+    <string name="home_block_title">Current block</string>
+    <string name="home_block_weeks">Weeks %1$s</string>
+    <string name="home_week_note">Week %1$d plan</string>
+    <string name="home_start_day">Start a training day</string>
+    <string name="home_videos_title">Anatomy videos</string>
+    <string name="home_videos_subtitle">Animated explainers for how muscles work and how to perform the exercises</string>
+    <string name="home_methodology_title">Methodology pillars</string>
+    <string name="home_methodology_model">Training model: %1$s</string>
+    <string name="home_schedule_title">Suggested weekly schedule</string>
+    <string name="home_guidelines_title">Program guidelines</string>
+    <string name="home_double_progression_title">Double progression rule</string>
+    <string name="pillar_reps_format">Reps: %1$s</string>
+    <string name="pillar_load_format">Load: %1$s</string>
+    <string name="pillar_rest_format">Rest: %1$d s</string>
+    <string name="pillar_rpe_format">Effort: %1$s</string>
+
+    <!-- Program -->
+    <string name="program_title">8-week plan</string>
+    <string name="program_week_strip_title">Week timeline</string>
+    <string name="program_day_stats">%1$d sections • %2$d exercises</string>
+
+    <!-- Day detail -->
+    <string name="day_detail_progress">Day progress</string>
+    <string name="day_all_done">Great job! Every exercise in this day is done</string>
+    <string name="day_watch_video">Watch the anatomy explainer for this day</string>
+
+    <!-- Anatomy videos -->
+    <string name="videos_title">Anatomy videos</string>
+    <string name="videos_subtitle">Pick a muscle to watch its animated explainer</string>
+    <string name="videos_available">Bundled and ready</string>
+    <string name="videos_missing">Not bundled — copy the video file into assets/videos</string>
+    <string name="videos_play">Play video</string>
+    <string name="videos_empty">No videos are defined in muscle_video_map yet</string>
+    <string name="videos_streaming_note_title">Note</string>
+
+    <!-- Video player -->
+    <string name="player_error">Could not play the video. Make sure the file is copied into the project assets/videos folder.</string>
+
+    <!-- Muscle names -->
+    <string name="muscle_chest">Chest</string>
+    <string name="muscle_back">Back</string>
+    <string name="muscle_shoulders">Shoulders</string>
+    <string name="muscle_biceps">Biceps</string>
+    <string name="muscle_triceps">Triceps</string>
+    <string name="muscle_quads">Quads</string>
+    <string name="muscle_hamstrings">Hamstrings</string>
+    <string name="muscle_calves">Calves</string>
+    <string name="muscle_abs">Abs</string>
+</resources>

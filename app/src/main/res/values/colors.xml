@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the Compose studio background (#010106) to avoid any flash
+         between window creation and the first Compose frame. -->
+    <color name="window_background">#010106</color>
+</resources>

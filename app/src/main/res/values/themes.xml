@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal dark Compose host theme. The real theming happens in Compose
+         (see com.totalpower.anatomy.Theme.kt); this only guarantees a dark
+         window before the first frame. -->
+    <style name="Theme.TotalPowerAnatomy" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

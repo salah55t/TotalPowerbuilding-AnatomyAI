@@ -1,0 +1,75 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="ar">
+
+    <!-- إعدادات عامة -->
+    <string name="app_name">القوة والتشريح AI</string>
+
+    <!-- شريط التنقل السفلي -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_program">البرنامج</string>
+    <string name="nav_videos">الفيديوهات</string>
+
+    <!-- عناصر مشتركة -->
+    <string name="back">رجوع</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="error_loading_program">تعذّر تحميل البرنامج. تحقق من ملفات التطبيق ثم أعد المحاولة.</string>
+    <string name="done">تم</string>
+    <string name="progress_summary">%1$d/%2$d تم</string>
+    <string name="week_number">الأسبوع %1$d</string>
+    <string name="sets_reps_format">%1$d مجموعات × %2$d</string>
+    <string name="load_format">الحِمل: %1$s</string>
+    <string name="rest_format">راحة %1$d ثانية</string>
+    <string name="cue_title">تلميح الأداء</string>
+
+    <!-- الشاشة الرئيسية -->
+    <string name="home_weeks_days">%1$d أسابيع • %2$d أيام تدريب أسبوعياً</string>
+    <string name="home_select_week">اختر الأسبوع لعرض كتلته وخطة الأسبوع</string>
+    <string name="home_block_title">الكتلة الحالية</string>
+    <string name="home_block_weeks">الأسابيع %1$s</string>
+    <string name="home_week_note">خطة الأسبوع %1$d</string>
+    <string name="home_start_day">ابدأ اليوم</string>
+    <string name="home_videos_title">فيديوهات التشريح</string>
+    <string name="home_videos_subtitle">شروح أنيمي تفاعلية لعمل العضلات وأداء التمارين</string>
+    <string name="home_methodology_title">ركائز المنهجية</string>
+    <string name="home_methodology_model">النموذج التدريبي: %1$s</string>
+    <string name="home_schedule_title">التوزيع الأسبوعي المقترح</string>
+    <string name="home_guidelines_title">إرشادات البرنامج</string>
+    <string name="home_double_progression_title">قاعدة التدرج المزدوج</string>
+    <string name="pillar_reps_format">التكرارات: %1$s</string>
+    <string name="pillar_load_format">الحِمل: %1$s</string>
+    <string name="pillar_rest_format">الراحة: %1$d ثانية</string>
+    <string name="pillar_rpe_format">الجهد: %1$s</string>
+
+    <!-- شاشة البرنامج -->
+    <string name="program_title">خطة الـ 8 أسابيع</string>
+    <string name="program_week_strip_title">الخط الزمني للأسابيع</string>
+    <string name="program_day_stats">%1$d أقسام • %2$d تمرين</string>
+
+    <!-- شاشة تفاصيل اليوم -->
+    <string name="day_detail_progress">إنجاز اليوم</string>
+    <string name="day_all_done">أحسنت! أكملت جميع تمارين هذا اليوم</string>
+    <string name="day_watch_video">شاهد شرح التشريح لهذا اليوم</string>
+
+    <!-- شاشة فيديوهات التشريح -->
+    <string name="videos_title">فيديوهات التشريح</string>
+    <string name="videos_subtitle">اختر عضلة لتشاهد شرحها التشريحي بالأنيمي</string>
+    <string name="videos_available">مدمج ومتوفر</string>
+    <string name="videos_missing">غير مدمج — انسخ ملف الفيديو إلى assets/videos</string>
+    <string name="videos_play">تشغيل الفيديو</string>
+    <string name="videos_empty">لا توجد فيديوهات معرّفة في muscle_video_map بعد</string>
+    <string name="videos_streaming_note_title">ملاحظة</string>
+
+    <!-- مشغّل الفيديو -->
+    <string name="player_error">تعذّر تشغيل الفيديو. تأكد من نسخ الملف إلى مجلد assets/videos داخل المشروع.</string>
+
+    <!-- أسماء العضلات -->
+    <string name="muscle_chest">الصدر</string>
+    <string name="muscle_back">الظهر</string>
+    <string name="muscle_shoulders">الأكتاف</string>
+    <string name="muscle_biceps">البايسبس</string>
+    <string name="muscle_triceps">الترايسبس</string>
+    <string name="muscle_quads">الفخذ الأمامي</string>
+    <string name="muscle_hamstrings">الفخذ الخلفي</string>
+    <string name="muscle_calves">السمانة</string>
+    <string name="muscle_abs">البطن</string>
+</resources>

@@ -1,0 +1,493 @@
+{
+  "id": "total-powerbuilding-ar",
+  "name": "Total Powerbuilding | القوة والتضخيم الشامل",
+  "subtitle": "برنامج هجين من 8 أسابيع: قوة قصوى + تضخيم عضلي + تحمل",
+  "language": "ar",
+  "direction": "rtl",
+  "anatomical_language": "en",
+  "days_per_week": 4,
+  "weeks": 8,
+  "methodology": {
+    "model": "Hybrid PHAT / Powerbuilding",
+    "pillars": [
+      {
+        "id": "strength",
+        "name": "القوة القصوى",
+        "name_en": "Maximal Strength",
+        "reps": "3-5",
+        "load": "85-90% 1RM",
+        "rest_s": 180,
+        "rpe": "7-9 (اترك 1-2 تكرار احتياطي)"
+      },
+      {
+        "id": "hypertrophy",
+        "name": "التضخيم العضلي",
+        "name_en": "Hypertrophy",
+        "reps": "8-12",
+        "load": "65-75% 1RM",
+        "rest_s": 75,
+        "rpe": "8-10 (آخر مجموعة قرب الفشل)"
+      },
+      {
+        "id": "endurance",
+        "name": "التحمل العضلي والقلبي",
+        "name_en": "Muscular & Cardiovascular Endurance",
+        "reps": "15-20+",
+        "load": "وزن الجسم أو حِمل خفيف",
+        "rest_s": 40,
+        "rpe": "9-10 (دوائر متصلة)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "id": 1,
+      "name": "كتلة القوة",
+      "name_en": "Strength Block",
+      "weeks": [1, 2, 3, 4],
+      "goal": "بناء أساس قوة قصوى في الحركات المركبة الكبرى",
+      "goal_en": "Build maximal strength on the big compounds",
+      "emphasis": "الحركات المركبة ثقيلة أولاً، ثم تضخيم مساند قصير"
+    },
+    {
+      "id": 2,
+      "name": "كتلة التضخيم",
+      "name_en": "Hypertrophy Block",
+      "weeks": [5, 6, 7, 8],
+      "goal": "تحويل القوة إلى حجم عضلي عبر رفع الحجم الأسبوعي",
+      "goal_en": "Convert strength into muscle size via higher volume",
+      "emphasis": "رفع عدد المجموعات والتكرارات مع تقنيات كثافة في الأسبوع الأخير"
+    }
+  ],
+  "schedule_note": "يوم راحة بين كل يومين تدريبيين (مثال: السبت - الاثنين - الأربعاء - الخميس)",
+  "schedule_suggestion": ["السبت", "الاثنين", "الأربعاء", "الخميس"],
+  "days": [
+    {
+      "id": "d1",
+      "order": 1,
+      "name": "قوة الجزء العلوي",
+      "name_en": "Upper Power",
+      "focus_muscles": ["chest", "back", "shoulders", "biceps", "triceps"],
+      "video": "ar-back.mp4",
+      "sections": [
+        {
+          "kind": "strength",
+          "name": "القوة القصوى",
+          "name_en": "Max Strength",
+          "exercises": [
+            {
+              "name": "ضغط البنش بالبار",
+              "name_en": "Barbell Bench Press",
+              "muscle": "chest",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "3-5", "load": "85-90% 1RM", "rest_s": 180 },
+                { "block": 2, "sets": 4, "reps": "4-6", "load": "78-84% 1RM", "rest_s": 150 }
+              ],
+              "cue": "أنزل البار حتى منتصف الصدر ببطء وادفع بقوة"
+            },
+            {
+              "name": "تجديف البار الثقيل",
+              "name_en": "Heavy Barbell Row",
+              "muscle": "back",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "4-6", "load": "82-87% 1RM", "rest_s": 180 },
+                { "block": 2, "sets": 4, "reps": "6-8", "load": "75-80% 1RM", "rest_s": 150 }
+              ],
+              "cue": "اسحب بالمرفقين نحو السرة واثبت بجذع مستقيم"
+            },
+            {
+              "name": "الضغط العسكري بالبار",
+              "name_en": "Barbell Overhead Press",
+              "muscle": "shoulders",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "5-6", "load": "80-85% 1RM", "rest_s": 150 },
+                { "block": 2, "sets": 3, "reps": "6-8", "load": "72-78% 1RM", "rest_s": 120 }
+              ],
+              "cue": "شدّ عضلات البطن والمؤخرة وادفع البار فوق الرأس"
+            }
+          ]
+        },
+        {
+          "kind": "hypertrophy",
+          "name": "التضخيم المساند",
+          "name_en": "Hypertrophy Support",
+          "exercises": [
+            {
+              "name": "عقلة مثقلة (أو سحب أمامي بالآلة)",
+              "name_en": "Weighted Pull-up (or Lat Pulldown)",
+              "muscle": "back",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "6-8", "load": "RPE 8", "rest_s": 90 },
+                { "block": 2, "sets": 4, "reps": "8-10", "load": "RPE 8-9", "rest_s": 90 }
+              ],
+              "cue": "ابدأ من مفاصل الكتف واسحب صدراً نحو البار"
+            },
+            {
+              "name": "ضغط دمبل على مقعد مائل",
+              "name_en": "Incline Dumbbell Press",
+              "muscle": "chest",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "8-10", "load": "RPE 8", "rest_s": 75 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 8-9", "rest_s": 75 }
+              ],
+              "cue": "زاوية مقعد 30 درجة وادفع حتى قرب التماس"
+            },
+            {
+              "name": "رفرفة جانبية بالدمبل",
+              "name_en": "Dumbbell Lateral Raise",
+              "muscle": "shoulders",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "12-15", "load": "خفيف", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "15-20", "load": "خفيف", "rest_s": 60 }
+              ],
+              "cue": "ارفع حتى مستوى الكتف بزوايا ثابتة دون هزّ"
+            },
+            {
+              "name": "ثني البايسبس بالبار الزجزاج",
+              "name_en": "EZ-Bar Curl",
+              "muscle": "biceps",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "8-10", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 8-9", "rest_s": 60 }
+              ],
+              "cue": "ثبت المرفقين بجانب الجسم وأعد ببطء"
+            },
+            {
+              "name": "دفع الحبل لأسفل (الترايسبس)",
+              "name_en": "Rope Triceps Pushdown",
+              "muscle": "triceps",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "10-12", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "12-15", "load": "RPE 8-9", "rest_s": 60 }
+              ],
+              "cue": "افرد الذراعين كاملاً وافصل الحبل في الأسفل"
+            }
+          ]
+        },
+        {
+          "kind": "endurance",
+          "name": "إنهاء التحمل",
+          "name_en": "Endurance Finisher",
+          "exercises": [
+            {
+              "name": "دائرة: ضغط أرضي + تجديف مقلوب",
+              "name_en": "Circuit: Push-ups + Inverted Rows",
+              "muscle": "chest",
+              "rx": [
+                { "block": 1, "sets": 2, "reps": "15-20+", "load": "وزن الجسم", "rest_s": 45 },
+                { "block": 2, "sets": 3, "reps": "20+", "load": "وزن الجسم", "rest_s": 40 }
+              ],
+              "cue": "جولات متصلة بأقل راحة ممكنة مع تنفس منتظم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "order": 2,
+      "name": "قوة الجزء السفلي",
+      "name_en": "Lower Power",
+      "focus_muscles": ["quads", "hamstrings", "calves", "abs"],
+      "video": null,
+      "sections": [
+        {
+          "kind": "strength",
+          "name": "القوة القصوى",
+          "name_en": "Max Strength",
+          "exercises": [
+            {
+              "name": "سكوات خلفي بالبار",
+              "name_en": "Barbell Back Squat",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "3-5", "load": "85-90% 1RM", "rest_s": 180 },
+                { "block": 2, "sets": 4, "reps": "4-6", "load": "78-84% 1RM", "rest_s": 150 }
+              ],
+              "cue": "انزل حتى موازاة الفخذ للأرض وادفع من الكعبين"
+            },
+            {
+              "name": "الرفعة الميتة",
+              "name_en": "Deadlift",
+              "muscle": "hamstrings",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "3-4", "load": "85-88% 1RM", "rest_s": 180 },
+                { "block": 2, "sets": 3, "reps": "4-6", "load": "78-84% 1RM", "rest_s": 150 }
+              ],
+              "cue": "بار ملاصق للساقين وظهر محايد وادفع الأرض بقدميك"
+            }
+          ]
+        },
+        {
+          "kind": "hypertrophy",
+          "name": "التضخيم المساند",
+          "name_en": "Hypertrophy Support",
+          "exercises": [
+            {
+              "name": "ضغط الأرجل بالآلة",
+              "name_en": "Leg Press",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "6-8", "load": "75-80% 1RM", "rest_s": 120 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "70-75% 1RM", "rest_s": 90 }
+              ],
+              "cue": "لا تقفل الركبتين في الأعلى وانزل بعمق آمن"
+            },
+            {
+              "name": "ثني الأرجل بالآلة مستلقياً",
+              "name_en": "Lying Leg Curl",
+              "muscle": "hamstrings",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "8-12", "load": "RPE 8", "rest_s": 75 },
+                { "block": 2, "sets": 4, "reps": "10-15", "load": "RPE 8-9", "rest_s": 75 }
+              ],
+              "cue": "اثبت الحوض على المقعد واثنِ ببطء للأسفل"
+            },
+            {
+              "name": "رفع السمانة وقوفاً",
+              "name_en": "Standing Calf Raise",
+              "muscle": "calves",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "10-15", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "15-20", "load": "RPE 8-9", "rest_s": 60 }
+              ],
+              "cue": "نطاق كامل: انزل للأسفل حتى الشد وارفع على أطراف الأصابع"
+            },
+            {
+              "name": "ثني البطن بالحبل",
+              "name_en": "Cable Crunch",
+              "muscle": "abs",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "12-15", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 3, "reps": "15-20", "load": "RPE 9", "rest_s": 60 }
+              ],
+              "cue": "اثنِ من العمود الفقري لا من الورك واشدّ البطن في الأسفل"
+            }
+          ]
+        },
+        {
+          "kind": "endurance",
+          "name": "إنهاء التحمل",
+          "name_en": "Endurance Finisher",
+          "exercises": [
+            {
+              "name": "دائرة: بلانك + رفع سمانة بوزن الجسم",
+              "name_en": "Circuit: Plank + Bodyweight Calf Raises",
+              "muscle": "abs",
+              "rx": [
+                { "block": 1, "sets": 2, "reps": "بلانك 45 ثانية + 20 رفعة", "load": "وزن الجسم", "rest_s": 45 },
+                { "block": 2, "sets": 3, "reps": "بلانك 60 ثانية + 25 رفعة", "load": "وزن الجسم", "rest_s": 40 }
+              ],
+              "cue": "حافظ على شدّ البطن وخط مستقيم من الرأس للكعبين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "order": 3,
+      "name": "تضخيم الجزء العلوي + التحمل",
+      "name_en": "Upper Hypertrophy + Endurance",
+      "focus_muscles": ["chest", "back", "shoulders", "biceps", "triceps"],
+      "video": "en-shoulders.mp4",
+      "sections": [
+        {
+          "kind": "hypertrophy",
+          "name": "التضخيم",
+          "name_en": "Hypertrophy",
+          "exercises": [
+            {
+              "name": "ضغط دمبل مائل",
+              "name_en": "Incline Dumbbell Press",
+              "muscle": "chest",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "8-12", "load": "70-75% 1RM", "rest_s": 90 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 9", "rest_s": 75 }
+              ],
+              "cue": "انزل بمدى كامل حتى الشد واضغط من أعلى الحركة"
+            },
+            {
+              "name": "تجديف بصدر مدعوم",
+              "name_en": "Chest-Supported Row",
+              "muscle": "back",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "10-12", "load": "RPE 8", "rest_s": 90 },
+                { "block": 2, "sets": 4, "reps": "12-15", "load": "RPE 8-9", "rest_s": 75 }
+              ],
+              "cue": "صدر ملاصق للمسند واسحب بالمرفقين لا بيديك"
+            },
+            {
+              "name": "ضغط كتف بالدمبل جالساً",
+              "name_en": "Seated Dumbbell Shoulder Press",
+              "muscle": "shoulders",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "8-12", "load": "RPE 8", "rest_s": 90 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 8-9", "rest_s": 75 }
+              ],
+              "cue": "ظهر ملاصق للمسند ولا تدع المرفقين يتجاوزان مستوى الكتف بالأسفل"
+            },
+            {
+              "name": "رفرفة جانبية بالحبل",
+              "name_en": "Cable Lateral Raise",
+              "muscle": "shoulders",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "12-15", "load": "خفيف", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "15-20", "load": "خفيف", "rest_s": 60 }
+              ],
+              "cue": "شدّ ثابت في كل النطاق — الحبل يمنح مقاومة في الأسفل"
+            },
+            {
+              "name": "سوبرست: سحب أمامي + ثني بايسبس بالحبل",
+              "name_en": "Superset: Lat Pulldown + Cable Curl",
+              "muscle": "back",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "12-15 لكل تمرين", "load": "RPE 8", "rest_s": 75 },
+                { "block": 2, "sets": 4, "reps": "12-15 لكل تمرين", "load": "RPE 8-9", "rest_s": 60 }
+              ],
+              "cue": "نفّذ التمرينين متتاليين دون راحة ثم خذ راحتك"
+            },
+            {
+              "name": "سوبرست: دفع حبل + تمديد ترايسبس فوق الرأس",
+              "name_en": "Superset: Rope Pushdown + Overhead Extension",
+              "muscle": "triceps",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "12-15 لكل تمرين", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "12-15 لكل تمرين", "load": "RPE 8-9", "rest_s": 60 }
+              ],
+              "cue": "اشدّ الترايسبس ثانية كاملة في نهاية كل تكرار"
+            }
+          ]
+        },
+        {
+          "kind": "endurance",
+          "name": "دائرة التحمل",
+          "name_en": "Endurance Circuit",
+          "exercises": [
+            {
+              "name": "دائرة: ضغط أرضي + تجديف مقلوب + رفرفة 21",
+              "name_en": "Circuit: Push-ups + Inverted Rows + 21s Lateral Raise",
+              "muscle": "chest",
+              "rx": [
+                { "block": 1, "sets": 2, "reps": "15-20+ لكل حركة", "load": "وزن الجسم", "rest_s": 45 },
+                { "block": 2, "sets": 3, "reps": "20+ لكل حركة", "load": "وزن الجسم", "rest_s": 35 }
+              ],
+              "cue": "3 جولات متتالية بأقل راحة — رفرفة 21: 7 نصوص سفلية، 7 علوية، 7 كاملة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "order": 4,
+      "name": "تضخيم الجزء السفلي + التحمل",
+      "name_en": "Lower Hypertrophy + Endurance",
+      "focus_muscles": ["quads", "hamstrings", "calves", "abs"],
+      "video": null,
+      "sections": [
+        {
+          "kind": "hypertrophy",
+          "name": "التضخيم",
+          "name_en": "Hypertrophy",
+          "exercises": [
+            {
+              "name": "سكوات أمامي (أو هاك سكوات)",
+              "name_en": "Front Squat (or Hack Squat)",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "8-10", "load": "70-75% 1RM", "rest_s": 120 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 8-9", "rest_s": 90 }
+              ],
+              "cue": "مرفقان مرتفعان للأسفل وعمق كامل مع ظهر مستقيم"
+            },
+            {
+              "name": "الرفعة الرومانية",
+              "name_en": "Romanian Deadlift",
+              "muscle": "hamstrings",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "8-10", "load": "70-75% 1RM", "rest_s": 120 },
+                { "block": 2, "sets": 4, "reps": "10-12", "load": "RPE 8-9", "rest_s": 90 }
+              ],
+              "cue": "ركبتان شبه ثابتتين وادفع الورك للخلف حتى شدّ الخلفية"
+            },
+            {
+              "name": "الطعن المتقدم بالمشبلات",
+              "name_en": "Walking Lunge",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "10-12 لكل رجل", "load": "دمبلان متوسطان", "rest_s": 90 },
+                { "block": 2, "sets": 3, "reps": "12-15 لكل رجل", "load": "دمبلان متوسطان", "rest_s": 75 }
+              ],
+              "cue": "خطوات طويلة وانزل حتى يقترب الركبة من الأرض"
+            },
+            {
+              "name": "مد الأرجل بالآلة",
+              "name_en": "Leg Extension",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 3, "reps": "12-15", "load": "RPE 8", "rest_s": 60 },
+                { "block": 2, "sets": 4, "reps": "15-20", "load": "RPE 9", "rest_s": 60 }
+              ],
+              "cue": "اثبت في الأعلى ثانية كاملة وأنزل ببطء 2-3 ثوانٍ"
+            },
+            {
+              "name": "رفع السمانة جالساً",
+              "name_en": "Seated Calf Raise",
+              "muscle": "calves",
+              "rx": [
+                { "block": 1, "sets": 4, "reps": "15-20", "load": "RPE 8", "rest_s": 45 },
+                { "block": 2, "sets": 5, "reps": "15-20", "load": "RPE 9", "rest_s": 45 }
+              ],
+              "cue": "توقف لحظة في الأسفل والقمة — نطاق كامل بلا ارتداد"
+            }
+          ]
+        },
+        {
+          "kind": "endurance",
+          "name": "دائرة التحمل",
+          "name_en": "Endurance Circuit",
+          "exercises": [
+            {
+              "name": "دائرة: سكوات جوبلت + مرجحة كتل + قفزة سكوات",
+              "name_en": "Circuit: Goblet Squat + KB Swing + Jump Squat",
+              "muscle": "quads",
+              "rx": [
+                { "block": 1, "sets": 2, "reps": "15-20 لكل حركة", "load": "حِمل خفيف", "rest_s": 45 },
+                { "block": 2, "sets": 3, "reps": "20+ لكل حركة", "load": "حِمل خفيف", "rest_s": 35 }
+              ],
+              "cue": "دائرة متصلة تنشط القلب — حافظ على تقنية نظيفة عند التعب"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "progression": {
+    "strength_block_weeks": [
+      { "week": 1, "load": "85% 1RM", "note": "أسبوع تأسيس: ثبّت التقنية على الأحمال الثقيلة" },
+      { "week": 2, "load": "87.5% 1RM", "note": "أضف 2.5 كغ للعلوي و5 كغ للسفلي عند إتمام النطاق" },
+      { "week": 3, "load": "90% 1RM", "note": "أثقل أسبوع: تكرارات 3 مع راحة كاملة 3 دقائق" },
+      { "week": 4, "load": "90% 1RM", "note": "أسبوع المحاولة: جرّب أفضل تكرار (PR) في الحركة الرئيسية" }
+    ],
+    "hypertrophy_block_weeks": [
+      { "week": 5, "load": "78-84% 1RM للمركبة", "note": "انتقال: تكرارات أعلى مع أسبوع تعوّد على الحجم" },
+      { "week": 6, "load": "البناء", "note": "أضف مجموعة واحدة لتمارين التضخيم المساندة" },
+      { "week": 7, "load": "البناء", "note": "أضف مجموعة أخرى أو تقنية كثافة (تكرارات نصفية/هبوط وزني) في آخر مجموعة" },
+      { "week": 8, "load": "الذروة", "note": "أسبوع الذروة: نفس حجم الأسبوع 7 مع دفع RPE إلى 10 ثم أسبوع تفريغ بعد البرنامج" }
+    ],
+    "double_progression_rule": "عند بلوغ أعلى نطاق تكرارات في كل المجموعات بالتقنية السليمة: ارفع الوزن 2.5 كغ (علوي) أو 5 كغ (سفلي) وعد إلى أسفل النطاق"
+  },
+  "guidelines": [
+    { "title": "التسخين", "text": "5-8 دقائق كارديو خفيف ثم مجموعات تصاعدية للحركة الأولى (بار فارغ ثم 40% ثم 60% ثم 80%)" },
+    { "title": "النوم", "text": "7-9 ساعات يومياً — التعافي يحوّل التدريب إلى نتيجة" },
+    { "title": "التغذية", "text": "بروتين 1.6-2.2 غ لكل كغ من وزن الجسم يومياً وفائض سعرات خفيف (~200-300 سعرة) في كتلة التضخيم" },
+    { "title": "السلامة", "text": "استخدم أقفال البار والحارس (Spotter) في البنش والسكوات، وتوقف فوراً عند فقدان التقنية" },
+    { "title": "متى تتوقف", "text": "القوة: RPE 7-9 (لا تصل للفشل). التضخيم: آخر مجموعة RPE 9-10. التحمل: أكمل الدائرة بأقل راحة" }
+  ],
+  "muscle_video_map": {
+    "back": "ar-back.mp4",
+    "shoulders": "en-shoulders.mp4"
+  },
+  "video_streaming_note": "الفيديوهات المدمجة في assets/videos قابلة للاستبدال بعناوين بث (URLs) عبر تحديث muscle_video_map"
+}
