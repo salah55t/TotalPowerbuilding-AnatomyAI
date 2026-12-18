@@ -1,5 +1,6 @@
 package com.totalpower.anatomy.ui
 
+import com.totalpower.anatomy.R
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
